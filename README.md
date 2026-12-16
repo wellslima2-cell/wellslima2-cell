@@ -52,8 +52,10 @@ Engenheiro QA/SEC
 ## Métricas & Atividade
 
 <div align="center">
-  <!-- Painel modular gerado pelo lowlighter/metrics (calendário isométrico 3D, hábitos e linguagens) -->
-  <img src="https://raw.githubusercontent.com/wellslima2-cell/wellslima2-cell/main/github-metrics.svg" alt="GitHub Metrics" width="100%" />
+  <!-- Animação temporária enquanto os repositórios são publicados -->
+  <img src="https://raw.githubusercontent.com/wellslima2-cell/wellslima2-cell/main/activity-matrix.svg" alt="Activity Matrix QA/SEC" width="100%" />
+  <!-- Quando quiser voltar para o gráfico real do GitHub Metrics, basta remover os comentários abaixo e apagar a linha acima -->
+  <!-- <img src="https://raw.githubusercontent.com/wellslima2-cell/wellslima2-cell/main/github-metrics.svg" alt="GitHub Metrics" width="100%" /> -->
 </div>
 
 <details>
