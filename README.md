@@ -52,8 +52,8 @@ Engenheiro QA/SEC
 ## Métricas & Atividade
 
 <div align="center">
-  <!-- Animação temporária enquanto os repositórios são publicados -->
-  <img src="https://raw.githubusercontent.com/wellslima2-cell/wellslima2-cell/main/activity-matrix.svg" alt="Activity Matrix QA/SEC" width="100%" />
+  <!-- Painel animado temporário direto via README.md (sem arquivo extra) -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0C4A6E,100:06B6D4&height=170&section=header&text=QA%2FSEC%20TELEMETRY&fontSize=34&fontColor=E6EDF3&fontAlignY=40&desc=Sistema%20Online%20%E2%80%A2%20Aguardando%20novos%20commits&descSize=16&descAlignY=62&animation=twinkling" alt="QA/SEC Telemetry" width="100%" />
   <!-- Quando quiser voltar para o gráfico real do GitHub Metrics, basta remover os comentários abaixo e apagar a linha acima -->
   <!-- <img src="https://raw.githubusercontent.com/wellslima2-cell/wellslima2-cell/main/github-metrics.svg" alt="GitHub Metrics" width="100%" /> -->
 </div>
